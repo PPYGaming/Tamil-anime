@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T09:02:20.078Z",
+  "lastUpdated": "2026-12-13T03:42:10.658Z",
   "region": "IN",
   "anime": [
     {
@@ -31634,6 +31634,11 @@
           "number": "1-11",
           "url": "https://www.youtube.com/watch?v=UhPRDI1fOb0",
           "platform": "YouTube"
+        },
+        {
+          "number": "1-12",
+          "url": "https://www.youtube.com/watch?v=DEFQvro_OdM",
+          "platform": "YouTube"
         }
       ],
       "youtube": [
@@ -31766,6 +31771,17 @@
           "quote": "[Tamil Dub] My Unique Skill Makes Me OP Even at Level 1 - Episode 11 | Muse IN",
           "channelId": "UCYYhAzgWuxPauRXdPpLAX3Q",
           "videoId": "UhPRDI1fOb0",
+          "channelCheck": "api-confirmed"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=DEFQvro_OdM",
+          "source": "Muse India (YouTube)",
+          "checkedAt": "2026-12-13",
+          "note": "Official channel video; its title begins with \"Tamil Dub\" (YouTube channel and ownership confirmed through the API).",
+          "quote": "[Tamil Dub] My Unique Skill Makes Me OP Even at Level 1 - Episode 12 | Muse IN",
+          "channelId": "UCYYhAzgWuxPauRXdPpLAX3Q",
+          "videoId": "DEFQvro_OdM",
           "channelCheck": "api-confirmed"
         }
       ],
@@ -32022,6 +32038,29 @@
           "availability": "public",
           "scannedAt": "2026-12-12T09:02:20.078Z",
           "checkedAt": "2026-12-12T09:02:20.078Z"
+        },
+        {
+          "videoId": "DEFQvro_OdM",
+          "channelId": "UCYYhAzgWuxPauRXdPpLAX3Q",
+          "evidenceUrl": "https://www.youtube.com/watch?v=DEFQvro_OdM",
+          "rawTitle": "[Tamil Dub] My Unique Skill Makes Me OP Even at Level 1 - Episode 12 | Muse IN",
+          "rawDescription": "Anime Title: [My Unique Skill Makes Me OP Even at Level 1]  [Tamil Dub] Playlist: https://www.youtube.com/playlist?list=PLS6U-COebPLQ ———————————————————— Muse India provides the most popular anime content and updates from Japan! Watch licensed animations on legal OTT platforms and support your favorite anime now! For more information, please visit: Facebook: https://www.facebook.com/MuseIndiaChannel/ Instagram: https://www.instagram.com/museacg_in/ #TamilDub #anime #MuseIndia #MuseIN",
+          "languageProof": "title begins with \"Tamil Dub\"",
+          "publishedAt": "2026-12-12T16:00:06Z",
+          "durationSeconds": 1421,
+          "kind": "episode",
+          "season": null,
+          "seasonSource": "tmdb-single-regular-season",
+          "episode": 12,
+          "episodeNumber": "1-12",
+          "series": {
+            "tmdbId": 201363,
+            "source": "catalog",
+            "matchedName": "My Unique Skill Makes Me OP Even at Level 1"
+          },
+          "availability": "public",
+          "scannedAt": "2026-12-13T03:42:10.658Z",
+          "checkedAt": "2026-12-13T03:42:10.658Z"
         }
       ],
       "inclusionSource": "youtube-official-channel-discovery",
@@ -32063,7 +32102,7 @@
     "manualAnime": 120,
     "tamilDubVerification": "Required: every added title needs tamilDubVerified:true and an official-source URL",
     "lastScan": {
-      "scannedAt": "2026-12-12T09:02:20.078Z",
+      "scannedAt": "2026-12-13T03:42:10.658Z",
       "status": "zero-add",
       "zeroAddReason": "124 manifest entries were already in the catalog Discovery: Every discovered Tamil Dub episode already belongs to a catalog record; nothing new to add.",
       "manifest": {
@@ -32107,7 +32146,7 @@
       "discovery": {
         "status": "complete",
         "skipReason": null,
-        "scannedAt": "2026-12-12T09:02:20.078Z",
+        "scannedAt": "2026-12-13T03:42:10.658Z",
         "sources": {
           "youtube": {
             "configured": true,
