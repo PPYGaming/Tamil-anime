@@ -3668,6 +3668,30 @@
       "snippet": "&lt;iframe src=\" &lt;img src=\"",
       "foundAt": "2026-12-13",
       "status": "needsReview"
+    },
+    {
+      "title": "418",
+      "platform": "Netflix",
+      "pageUrl": "https://www.netflix.com/title/82193859",
+      "snippet": "418 [...] # 418 When medical students explore an abandoned college sealed for 15 years, they open Room 418 — unleashing a supernatural force that defies all logic. Starring: Chaithra J. Achar, Surya Raj Veerabathini, Charan Lakkaraju ## More Details #### Watch offline Available to download #### Genr",
+      "foundAt": "2026-12-13",
+      "status": "needsReview"
+    },
+    {
+      "title": "Kara",
+      "platform": "Netflix",
+      "pageUrl": "https://www.netflix.com/title/82057588",
+      "snippet": "# Kara - 2026 - ⁨16+⁩ - Drama [...] A thief tries to go straight, but when predatory banks trap his father in debt, he returns to crime — with a determined cop closing in on his trail. Starring: Dhanush, Mamitha Baiju, K.S. Ravikumar ## More Details #### Watch offline Available to download #### Genr",
+      "foundAt": "2026-12-13",
+      "status": "needsReview"
+    },
+    {
+      "title": "JioHotstar Singapore - Watch Hindi, Tamil and Telugu Movies & Shows Online",
+      "platform": "JioHotstar",
+      "pageUrl": "https://www.hotstar.com/sg/movies/bohemian-rhapsody/1260012205",
+      "snippet": "# JioHotstar JioHotstarSubscribe Home Search Series Movies Sports My Space Jio Hotstar Home ## New on JioHotstar View All #### Company - Supported Devices - Sitemap #### Need Help? - Help - Share Feedback ©Disney. All rights reserved - Privacy Policy - Terms Of Use Get it on Google Play Download on ",
+      "foundAt": "2026-12-13",
+      "status": "needsReview"
     }
   ]
 }
