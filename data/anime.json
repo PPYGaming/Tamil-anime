@@ -247,19 +247,11 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/10/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 5,
       "anidubSeasonIds": [
         67,
@@ -395,19 +387,11 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/11/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 66,
       "anidubSeasonIds": [
         192
@@ -631,23 +615,15 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/9/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=3",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 7,
       "anidubSeasonIds": [
         71,
@@ -910,19 +886,11 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/11/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 6,
       "anidubSeasonIds": [
         69,
@@ -1125,23 +1093,15 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/9/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=16",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 28,
       "anidubSeasonIds": [
         124,
@@ -1276,23 +1236,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/11/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=13",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 57,
       "anidubSeasonIds": [
         181
@@ -1472,23 +1424,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/11/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=14",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 64,
       "anidubSeasonIds": [
         189,
@@ -1659,23 +1603,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/9/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=16",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 83,
       "anidubSeasonIds": [
         212
@@ -1824,23 +1760,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/8/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=17",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 87,
       "anidubSeasonIds": [
         216
@@ -1992,23 +1920,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/8/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=17",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 89,
       "anidubSeasonIds": [
         218
@@ -2155,19 +2075,11 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/7/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 183,
       "anidubSeasonIds": [
         336
@@ -2363,23 +2275,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/7/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=5",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 98,
       "anidubSeasonIds": [
         231,
@@ -2706,23 +2610,15 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/11/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=13",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 10,
       "anidubSeasonIds": [
         87,
@@ -2854,19 +2750,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=20",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 206,
       "anidubSeasonIds": [
         362
@@ -3240,7 +3132,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 1,
       "anidubSeasonIds": [
         58
@@ -3695,7 +3587,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 2,
       "anidubSeasonIds": [
         51
@@ -4081,7 +3973,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 45,
       "anidubSeasonIds": [
         156
@@ -4612,7 +4504,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 8,
       "anidubSeasonIds": [
         74
@@ -5096,7 +4988,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 9,
       "anidubSeasonIds": [
         81
@@ -5354,7 +5246,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "tamilDubEvidenceScope": "Season 2",
       "tamilDubEvidenceQuote": "\"Radiant Season 2 Language: Tamil and Telugu Release Date: June 26\""
     },
@@ -5612,7 +5504,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 32,
       "anidubSeasonIds": [
         131
@@ -6029,7 +5921,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 26,
       "anidubSeasonIds": [
         119
@@ -6315,7 +6207,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 42,
       "anidubSeasonIds": [
         148
@@ -6643,7 +6535,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 3,
       "anidubSeasonIds": [
         61,
@@ -7153,7 +7045,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 20,
       "anidubSeasonIds": [
         109
@@ -7355,7 +7247,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 3,
       "anidubSeasonIds": [
         63
@@ -8461,7 +8353,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 11,
       "anidubSeasonIds": [
         11
@@ -8650,7 +8542,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "tamilDubEvidenceScope": "Season 1",
       "tamilDubEvidenceQuote": "\"[Tamil Dub] Mob Psycho 100 - Episode 01 | Muse IN\""
     },
@@ -8819,7 +8711,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "tamilDubEvidenceScope": "Season 2",
       "tamilDubEvidenceQuote": "\"[Tamil Dub] Mob Psycho 100 II - Episode 01 | Muse IN\""
     },
@@ -8992,7 +8884,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 30,
       "anidubSeasonIds": [
         30
@@ -9620,7 +9512,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "tamilDubEvidenceScope": "Season 2",
       "tamilDubEvidenceQuote": "\"[Tamil Dub] Classroom of the Elite Season 2 - Episode 01 | Muse IN\""
     },
@@ -10183,7 +10075,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "tamilDubEvidenceScope": "Season 1",
       "tamilDubEvidenceQuote": "\"[Tamil Dub] Skeleton Knight in Another World | Episode 01 (S1E01) | Muse IN\""
     },
@@ -10348,7 +10240,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "tamilDubEvidenceScope": "Season 1",
       "tamilDubEvidenceQuote": "\"[Tamil Dub] A Gatherer's Adventure in Isekai - Episode 01 | Muse IN\""
     },
@@ -10583,7 +10475,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "tamilDubEvidenceScope": "Season 1",
       "tamilDubEvidenceQuote": "\"[Tamil Dub] Campfire Cooking in Another World - Episode 01 (S1E01) | Muse IN\""
     },
@@ -10674,7 +10566,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "tamilDubEvidenceScope": "Season 2",
       "tamilDubEvidenceQuote": "\"[Tamil Dub] Campfire Cooking in Another World - Episode 13 (S2E01) | Muse IN\""
     },
@@ -10854,23 +10746,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/6/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=6",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 201,
       "anidubSeasonIds": [
         357
@@ -11024,19 +10908,11 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/10/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 74,
       "anidubSeasonIds": [
         202
@@ -11185,23 +11061,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/7/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=20",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 100,
       "anidubSeasonIds": [
         234
@@ -11352,19 +11220,11 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/11/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 111,
       "anidubSeasonIds": [
         247
@@ -11515,23 +11375,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/7/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=20",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 101,
       "anidubSeasonIds": [
         235
@@ -11728,23 +11580,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/7/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=20",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 196,
       "anidubSeasonIds": [
         352
@@ -11898,19 +11742,11 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/9/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 142,
       "anidubSeasonIds": [
         287
@@ -12133,19 +11969,11 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/7/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 31,
       "anidubSeasonIds": [
         129,
@@ -12280,19 +12108,11 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/11/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 65,
       "anidubSeasonIds": [
         191
@@ -12583,15 +12403,11 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 24,
       "anidubSeasonIds": [
         114,
@@ -12767,23 +12583,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/8/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=18",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 158,
       "anidubSeasonIds": [
         309
@@ -12933,23 +12741,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/9/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=16",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 82,
       "anidubSeasonIds": [
         211
@@ -13151,23 +12951,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/11/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=3",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 67,
       "anidubSeasonIds": [
         193,
@@ -13386,19 +13178,11 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/11/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 113,
       "anidubSeasonIds": [
         249,
@@ -13619,23 +13403,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/7/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=20",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 94,
       "anidubSeasonIds": [
         227
@@ -13859,23 +13635,15 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/8/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=18",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 4,
       "anidubSeasonIds": [
         65,
@@ -14008,19 +13776,11 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/11/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 63,
       "anidubSeasonIds": [
         188
@@ -14169,23 +13929,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/10/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=15",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 77,
       "anidubSeasonIds": [
         206
@@ -14334,23 +14086,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/9/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=16",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 80,
       "anidubSeasonIds": [
         209
@@ -14571,19 +14315,11 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/11/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 14,
       "anidubSeasonIds": [
         93,
@@ -14717,15 +14453,11 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 175,
       "anidubSeasonIds": [
         328
@@ -14874,19 +14606,11 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/10/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 75,
       "anidubSeasonIds": [
         203
@@ -15036,23 +14760,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/9/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=17",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 86,
       "anidubSeasonIds": [
         215
@@ -15217,23 +14933,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/7/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=20",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 194,
       "anidubSeasonIds": [
         350
@@ -15384,19 +15092,11 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/9/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 84,
       "anidubSeasonIds": [
         213
@@ -15594,19 +15294,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=19",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 187,
       "anidubSeasonIds": [
         340
@@ -15756,19 +15452,11 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/7/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 97,
       "anidubSeasonIds": [
         230
@@ -15988,23 +15676,15 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/9/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=16",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 34,
       "anidubSeasonIds": [
         138,
@@ -16347,15 +16027,11 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 121,
       "anidubSeasonIds": [
         259,
@@ -16558,19 +16234,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=19",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 96,
       "anidubSeasonIds": [
         229
@@ -16720,19 +16392,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=18",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 91,
       "anidubSeasonIds": [
         220
@@ -16931,23 +16599,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/11/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil/",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 61,
       "anidubSeasonIds": [
         185,
@@ -17113,19 +16773,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=5",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 186,
       "anidubSeasonIds": [
         339
@@ -17275,23 +16931,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/7/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=20",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 99,
       "anidubSeasonIds": [
         233
@@ -17489,23 +17137,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/7/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=19",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 95,
       "anidubSeasonIds": [
         228
@@ -17654,19 +17294,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=14",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 70,
       "anidubSeasonIds": [
         198
@@ -17867,19 +17503,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=3",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 76,
       "anidubSeasonIds": [
         204,
@@ -18049,19 +17681,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=21",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 136,
       "anidubSeasonIds": [
         279
@@ -18195,19 +17823,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=21",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 90,
       "anidubSeasonIds": [
         219
@@ -18357,19 +17981,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=13",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 58,
       "anidubSeasonIds": [
         182
@@ -18582,19 +18202,15 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=20",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 51,
       "anidubSeasonIds": [
         170
@@ -18818,19 +18434,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=4",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 56,
       "anidubSeasonIds": [
         178,
@@ -19068,23 +18680,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/6/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=3",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 118,
       "anidubSeasonIds": [
         255,
@@ -19278,23 +18882,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/7/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=5",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 108,
       "anidubSeasonIds": [
         244
@@ -19447,23 +19043,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/7/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=4",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 120,
       "anidubSeasonIds": [
         258
@@ -19668,23 +19256,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/7/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=2",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 137,
       "anidubSeasonIds": [
         280
@@ -19890,23 +19470,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/2/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil/",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 173,
       "anidubSeasonIds": [
         326
@@ -20056,23 +19628,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/6/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=2",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 123,
       "anidubSeasonIds": [
         264
@@ -20222,23 +19786,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/6/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=2",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 190,
       "anidubSeasonIds": [
         345
@@ -20388,15 +19944,11 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 78,
       "anidubSeasonIds": [
         207
@@ -20641,19 +20193,11 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/11/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 62,
       "anidubSeasonIds": [
         186,
@@ -20880,19 +20424,11 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/10/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 39,
       "anidubSeasonIds": [
         145
@@ -21230,23 +20766,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/8/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=19",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 93,
       "anidubSeasonIds": [
         222,
@@ -21664,23 +21192,15 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/8/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil/",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 46,
       "anidubSeasonIds": [
         159,
@@ -21815,23 +21335,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/10/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=15",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 73,
       "anidubSeasonIds": [
         201
@@ -22148,19 +21660,11 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/7/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 18,
       "anidubSeasonIds": [
         105,
@@ -22299,23 +21803,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/8/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=21",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 92,
       "anidubSeasonIds": [
         221
@@ -22467,23 +21963,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/8/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=18",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 162,
       "anidubSeasonIds": [
         313
@@ -22820,23 +22308,15 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/8/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=18",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 19,
       "anidubSeasonIds": [
         107,
@@ -23019,23 +22499,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/10/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=14",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 68,
       "anidubSeasonIds": [
         195,
@@ -23201,19 +22673,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=4",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 112,
       "anidubSeasonIds": [
         248
@@ -23892,7 +23360,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 13,
       "anidubSeasonIds": [
         90
@@ -24543,7 +24011,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 13,
       "anidubSeasonIds": [
         91
@@ -25194,7 +24662,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 13,
       "anidubSeasonIds": [
         92
@@ -25841,7 +25309,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "tamilDubEvidenceScope": "Season 3",
       "tamilDubEvidenceQuote": "\"[Tamil Dub] Classroom of the Elite Season 3 - Episode 01 | Muse IN\""
     },
@@ -25966,23 +25434,15 @@
       "numberOfEpisodes": 12,
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/8/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=19",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 174,
       "anidubSeasonIds": [
         327
@@ -26181,23 +25641,15 @@
       "numberOfEpisodes": 24,
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/10/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=14",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 69,
       "anidubSeasonIds": [
         197
@@ -26352,23 +25804,15 @@
       "numberOfEpisodes": 13,
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/8/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=17",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 88,
       "anidubSeasonIds": [
         217
@@ -26518,23 +25962,15 @@
       "numberOfEpisodes": 12,
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/9/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=17",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 85,
       "anidubSeasonIds": [
         214
@@ -26746,23 +26182,15 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/10/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=15",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 47,
       "anidubSeasonIds": [
         160
@@ -26897,19 +26325,11 @@
       "numberOfEpisodes": 12,
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/9/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 129,
       "anidubSeasonIds": [
         270
@@ -27293,19 +26713,15 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=6",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 35,
       "anidubSeasonIds": [
         140,
@@ -27432,23 +26848,15 @@
       "numberOfEpisodes": 11,
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/7/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=4",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "tamilDubEvidenceScope": "Whole series as announced",
       "tamilDubEvidenceQuote": "The series will be available worldwide in English, Hindi, Tamil and Telugu dubs (Release Date: May 7, 2026; Territories: Worldwide)"
     },
@@ -27621,23 +27029,15 @@
       "numberOfEpisodes": 24,
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/7/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=3",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 192,
       "anidubSeasonIds": [
         347,
@@ -27807,23 +27207,15 @@
       "numberOfEpisodes": 13,
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/10/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=15",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 79,
       "anidubSeasonIds": [
         208
@@ -28021,23 +27413,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=2",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 171,
       "anidubSeasonIds": [
         323
@@ -28200,7 +27584,7 @@
       "mediaType": "tv",
       "region": "IN",
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "tamilDubEvidenceScope": "Season 3: Tamil listed in the audio languages on a Season 3 episode page on Crunchyroll",
       "tamilDubEvidenceQuote": "Audio Japanese, English, Español (América Latina), Português (Brasil), हिंदी, தமிழ், తెలుగు"
     },
@@ -28390,23 +27774,15 @@
       ],
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/8/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=18",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 27,
       "anidubSeasonIds": [
         122,
@@ -28540,23 +27916,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil/",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 152,
       "anidubSeasonIds": [
         297
@@ -28745,19 +28113,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=6",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "tamilDubEvidenceScope": "Series-level: Tamil listed in the audio languages on the Crunchyroll series page; individual seasons are not separately confirmed",
       "tamilDubEvidenceQuote": "Audio: : Japanese, English, Deutsch, Español (América Latina), Français, Português (Brasil), Русский, हिंदी, தமிழ், తెలుగు"
     },
@@ -28880,23 +28244,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/11/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=5",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 71,
       "anidubSeasonIds": [
         199
@@ -29050,19 +28406,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=6",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 59,
       "anidubSeasonIds": [
         183
@@ -29309,23 +28661,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/10/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=15",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 122,
       "anidubSeasonIds": [
         263
@@ -29475,23 +28819,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/10/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=15",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 125,
       "anidubSeasonIds": [
         266
@@ -29632,23 +28968,15 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": true,
-          "tamilDubConfirmed": true,
-          "tamilEvidenceUrl": "https://animesalt.ro/language/tamil/page/10/",
-          "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-07T05:40:22.000Z"
-        },
-        {
           "name": "Toon Stream",
           "available": true,
           "tamilDubConfirmed": true,
           "tamilEvidenceUrl": "https://toonstream.us/category/tamil?type=all&page=15",
           "tamilEvidenceKind": "tamil-category",
-          "tamilEvidenceCheckedAt": "2026-12-21T03:32:48.000Z"
+          "tamilEvidenceCheckedAt": "2026-12-21T13:58:34.000Z"
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 131,
       "anidubSeasonIds": [
         272
@@ -29798,15 +29126,11 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "anidubId": 143,
       "anidubSeasonIds": [
         288
@@ -29927,7 +29251,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "posterSourceUrl": "https://anilist.co/anime/145064",
       "posterSourceTitle": "JUJUTSU KAISEN Season 2",
       "tamilDubReported": true,
@@ -30128,7 +29452,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "posterSourceUrl": "https://anilist.co/anime/166240",
       "posterSourceTitle": "Demon Slayer: Kimetsu no Yaiba Hashira Training Arc",
       "tamilDubReported": true,
@@ -30270,15 +29594,11 @@
       "region": "IN",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "tamilDubEvidenceScope": "Series-level: Tamil listed in the audio languages on the Crunchyroll series page; individual seasons are not separately confirmed",
       "tamilDubEvidenceQuote": "Audio: : Japanese, English, Deutsch, Español (América Latina), Français, Português (Brasil), हिंदी, தமிழ், తెలుగు"
     },
@@ -30967,7 +30287,7 @@
         }
       ],
       "freeSites": [],
-      "freeSitesCheckedAt": "2026-12-07"
+      "freeSitesCheckedAt": "2026-12-21"
     },
     {
       "id": "tmdb-288589",
@@ -31512,15 +30832,11 @@
       "tamilDubEvidenceScope": "Series-level",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "youtubePlaylists": [
         {
           "title": "[Tamil Dub] Easygoing Territory Defense by the Optimistic Lord | Muse IN",
@@ -32072,15 +31388,11 @@
       "tamilDubEvidenceScope": "Series-level",
       "freeSites": [
         {
-          "name": "Animesalt",
-          "available": false
-        },
-        {
           "name": "Toon Stream",
           "available": false
         }
       ],
-      "freeSitesCheckedAt": "2026-12-07",
+      "freeSitesCheckedAt": "2026-12-21",
       "youtubePlaylists": [
         {
           "title": "[Tamil Dub] My Unique Skill Makes Me OP Even at Level 1 | Muse IN",
@@ -32102,7 +31414,7 @@
     "manualAnime": 120,
     "tamilDubVerification": "Required: every added title needs tamilDubVerified:true and an official-source URL",
     "lastScan": {
-      "scannedAt": "2026-12-21T03:32:01.162Z",
+      "scannedAt": "2026-12-21T13:57:44.343Z",
       "status": "zero-add",
       "zeroAddReason": "124 manifest entries were already in the catalog Discovery: Tamil Dub videos were found but none could be placed safely; see the review list.",
       "manifest": {
@@ -32137,7 +31449,7 @@
       "discovery": {
         "status": "complete",
         "skipReason": null,
-        "scannedAt": "2026-12-21T03:32:01.162Z",
+        "scannedAt": "2026-12-21T13:57:44.343Z",
         "sources": {
           "youtube": {
             "configured": true,
