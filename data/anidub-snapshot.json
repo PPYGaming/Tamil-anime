@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T01:25:10.028Z",
+  "checkedAt": "2026-12-29T14:22:48.490Z",
   "anime": [
     {
       "id": 1,
@@ -4584,7 +4584,7 @@
       "type": "Series",
       "status": "Ongoing",
       "year": 2026,
-      "total_episodes": 1,
+      "total_episodes": 12,
       "synopsis": "It’s 1890, in America, the Steel Ball Run — the first horse racing championship across the North American continent — was about to begin. Johnny Joestar, once being hailed as a genius jockey, is now paralysed and lost in despair. He finds hope in the mysterious phenomena caused by Gyro Zeppeli, an outlaw aiming to win the race, and determines to participate in the 4,000 miles of grueling adventure.",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx190327-riJNCFL7w9y4.jpg",
       "created_at": "2026-10-17T01:44:28.633801+00:00"
@@ -7441,7 +7441,7 @@
       "id": 425,
       "anime_id": 255,
       "season_number": 2,
-      "season_name": "2nd Stage",
+      "season_name": "2nd-3rd Stage",
       "year": 2026
     },
     {
@@ -10544,10 +10544,10 @@
       "season_id": 425,
       "language": "Tamil",
       "platform": "Netflix",
-      "status": "Ongoing",
-      "episodes_dubbed": null,
+      "status": "Complete",
+      "episodes_dubbed": "11",
       "stream_url": null,
-      "updated_at": "2026-10-17T01:44:29.794871+00:00",
+      "updated_at": "2026-12-29T09:23:32.475+00:00",
       "notes": null
     },
     {
